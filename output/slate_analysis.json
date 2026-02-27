@@ -1,0 +1,551 @@
+{
+  "timestamp_utc": "2026-02-27T06:58:53.166970+00:00",
+  "date": "2026-02-27",
+  "games": [
+    {
+      "game_id": "g1",
+      "away": "NYK",
+      "home": "BOS",
+      "total": 227.5,
+      "spread_home": -6.5
+    },
+    {
+      "game_id": "g2",
+      "away": "DAL",
+      "home": "LAL",
+      "total": 234.0,
+      "spread_home": -2.0
+    },
+    {
+      "game_id": "g3",
+      "away": "PHX",
+      "home": "DEN",
+      "total": 231.0,
+      "spread_home": -4.5
+    }
+  ],
+  "data_completeness": 76,
+  "degraded_mode": true,
+  "missing_inputs": {
+    "ticket_handle_split": 1.0,
+    "travel_distance": 1.0,
+    "tracking_pnr_coverage": 1.0,
+    "late_news_feed": 0.5
+  },
+  "modeled": [
+    {
+      "player": "Jalen Brunson",
+      "prop": "PTS",
+      "book_line": 28.5,
+      "odds": -110,
+      "mu": 11.056535915578124,
+      "sigma": 4.179632369792041,
+      "dist": "NegBin",
+      "p_hit": 0.033666666666666664,
+      "p_market_fair": 0.5,
+      "edge": -0.4663333333333333,
+      "ev": -0.9357272727272727,
+      "clv_risk": "Normal",
+      "minutes_risk": "Low",
+      "corr_flags": "None",
+      "confidence": "C",
+      "p10": 3.0,
+      "p25": 5.0,
+      "p50": 9.0,
+      "p75": 15.0,
+      "p90": 21.0,
+      "dP_dMinutes": 0.016,
+      "dP_dUsage": 0.35,
+      "feat_contrib": [
+        [
+          "minutes_mean",
+          11.547007142857142
+        ],
+        [
+          "usage",
+          13.188
+        ],
+        [
+          "opponent_total_adj",
+          -0.2
+        ],
+        [
+          "spread_blowout_penalty",
+          -3.9
+        ],
+        [
+          "recent_min_trend",
+          0.14400000000000077
+        ],
+        [
+          "injury_tag_Q",
+          0.0
+        ],
+        [
+          "rest_days",
+          1.2
+        ],
+        [
+          "rate_feature",
+          9.42
+        ]
+      ],
+      "min_summary": {
+        "mu": 33.96178571428571,
+        "sd": 5.432570132064211,
+        "w_low": 0.20214285714285715,
+        "mu_main": 35.68,
+        "mu_low": 27.18,
+        "p_lt_24": 0.03334815029183452,
+        "p_lt_28": 0.1362299387188476
+      }
+    },
+    {
+      "player": "Jayson Tatum",
+      "prop": "REB",
+      "book_line": 8.5,
+      "odds": -105,
+      "mu": 7.3160057343835225,
+      "sigma": 3.399895448440432,
+      "dist": "NegBin",
+      "p_hit": 0.32666666666666666,
+      "p_market_fair": 0.4891657638136511,
+      "edge": -0.16249909714698446,
+      "ev": -0.3622222222222223,
+      "clv_risk": "Normal",
+      "minutes_risk": "Low",
+      "corr_flags": "None",
+      "confidence": "C",
+      "p10": 1.0,
+      "p25": 3.0,
+      "p50": 6.0,
+      "p75": 10.0,
+      "p90": 15.0,
+      "dP_dMinutes": 0.012,
+      "dP_dUsage": 0.21,
+      "feat_contrib": [
+        [
+          "minutes_mean",
+          11.548707142857143
+        ],
+        [
+          "usage",
+          13.524000000000001
+        ],
+        [
+          "opponent_total_adj",
+          -0.2
+        ],
+        [
+          "spread_blowout_penalty",
+          -3.9
+        ],
+        [
+          "recent_min_trend",
+          -0.16199999999999973
+        ],
+        [
+          "injury_tag_Q",
+          0.0
+        ],
+        [
+          "rest_days",
+          1.2
+        ],
+        [
+          "rate_feature",
+          3.87
+        ]
+      ],
+      "min_summary": {
+        "mu": 33.96678571428571,
+        "sd": 5.587339357595788,
+        "w_low": 0.20214285714285715,
+        "mu_main": 35.685,
+        "mu_low": 27.185000000000002,
+        "p_lt_24": 0.03722677901117616,
+        "p_lt_28": 0.1427801462272985
+      }
+    },
+    {
+      "player": "Luka Doncic",
+      "prop": "AST",
+      "book_line": 9.5,
+      "odds": -115,
+      "mu": 21.860505173333337,
+      "sigma": 5.877039915966768,
+      "dist": "NegBin",
+      "p_hit": 0.789,
+      "p_market_fair": 0.5108342361863488,
+      "edge": 0.2781657638136512,
+      "ev": 0.47508695652173905,
+      "clv_risk": "Elevated",
+      "minutes_risk": "Medium",
+      "corr_flags": "None",
+      "confidence": "B",
+      "p10": 6.0,
+      "p25": 11.0,
+      "p50": 18.0,
+      "p75": 30.0,
+      "p90": 43.0,
+      "dP_dMinutes": 0.012,
+      "dP_dUsage": 0.21,
+      "feat_contrib": [
+        [
+          "minutes_mean",
+          11.132571428571431
+        ],
+        [
+          "usage",
+          16.338
+        ],
+        [
+          "opponent_total_adj",
+          2.4
+        ],
+        [
+          "spread_blowout_penalty",
+          -1.2
+        ],
+        [
+          "recent_min_trend",
+          0.14400000000000077
+        ],
+        [
+          "injury_tag_Q",
+          -2.3
+        ],
+        [
+          "rest_days",
+          0.6
+        ],
+        [
+          "rate_feature",
+          12.84
+        ]
+      ],
+      "min_summary": {
+        "mu": 32.74285714285715,
+        "sd": 6.303698946504615,
+        "w_low": 0.25142857142857145,
+        "mu_main": 34.88,
+        "mu_low": 26.380000000000003,
+        "p_lt_24": 0.08272991051911771,
+        "p_lt_28": 0.22590746419124524
+      }
+    },
+    {
+      "player": "Anthony Davis",
+      "prop": "REB",
+      "book_line": 11.5,
+      "odds": -110,
+      "mu": 10.908291505428574,
+      "sigma": 4.151517864417441,
+      "dist": "NegBin",
+      "p_hit": 0.38333333333333336,
+      "p_market_fair": 0.5,
+      "edge": -0.11666666666666664,
+      "ev": -0.26818181818181813,
+      "clv_risk": "Normal",
+      "minutes_risk": "Low",
+      "corr_flags": "None",
+      "confidence": "C",
+      "p10": 3.0,
+      "p25": 5.0,
+      "p50": 9.0,
+      "p75": 15.0,
+      "p90": 22.0,
+      "dP_dMinutes": 0.012,
+      "dP_dUsage": 0.21,
+      "feat_contrib": [
+        [
+          "minutes_mean",
+          11.54567142857143
+        ],
+        [
+          "usage",
+          12.053999999999998
+        ],
+        [
+          "opponent_total_adj",
+          2.4
+        ],
+        [
+          "spread_blowout_penalty",
+          -1.2
+        ],
+        [
+          "recent_min_trend",
+          -0.27
+        ],
+        [
+          "injury_tag_Q",
+          0.0
+        ],
+        [
+          "rest_days",
+          0.6
+        ],
+        [
+          "rate_feature",
+          5.58
+        ]
+      ],
+      "min_summary": {
+        "mu": 33.957857142857144,
+        "sd": 5.829632956555964,
+        "w_low": 0.13142857142857142,
+        "mu_main": 35.075,
+        "mu_low": 26.575000000000003,
+        "p_lt_24": 0.043804740215839744,
+        "p_lt_28": 0.1533915762345494
+      }
+    },
+    {
+      "player": "Kevin Durant",
+      "prop": "PTS",
+      "book_line": 27.5,
+      "odds": -108,
+      "mu": 11.777737022734373,
+      "sigma": 4.313794674752185,
+      "dist": "NegBin",
+      "p_hit": 0.05658333333333333,
+      "p_market_fair": 0.4956702459300312,
+      "edge": -0.43908691259669785,
+      "ev": -0.8910246913580246,
+      "clv_risk": "Normal",
+      "minutes_risk": "Low",
+      "corr_flags": "None",
+      "confidence": "C",
+      "p10": 3.0,
+      "p25": 6.0,
+      "p50": 10.0,
+      "p75": 16.0,
+      "p90": 23.0,
+      "dP_dMinutes": 0.016,
+      "dP_dUsage": 0.35,
+      "feat_contrib": [
+        [
+          "minutes_mean",
+          12.062835714285715
+        ],
+        [
+          "usage",
+          13.23
+        ],
+        [
+          "opponent_total_adj",
+          1.2
+        ],
+        [
+          "spread_blowout_penalty",
+          -2.7
+        ],
+        [
+          "recent_min_trend",
+          -0.03600000000000051
+        ],
+        [
+          "injury_tag_Q",
+          0.0
+        ],
+        [
+          "rest_days",
+          0.6
+        ],
+        [
+          "rate_feature",
+          9.45
+        ]
+      ],
+      "min_summary": {
+        "mu": 35.47892857142857,
+        "sd": 5.094513743294107,
+        "w_low": 0.1707142857142857,
+        "mu_main": 36.93,
+        "mu_low": 28.43,
+        "p_lt_24": 0.012123455002431949,
+        "p_lt_28": 0.07104724901227816
+      }
+    },
+    {
+      "player": "Nikola Jokic",
+      "prop": "AST",
+      "book_line": 8.5,
+      "odds": -102,
+      "mu": 20.722091567780307,
+      "sigma": 5.721966853896734,
+      "dist": "NegBin",
+      "p_hit": 0.8094166666666667,
+      "p_market_fair": 0.4826358742837298,
+      "edge": 0.3267807923829369,
+      "ev": 0.6029624183006537,
+      "clv_risk": "Normal",
+      "minutes_risk": "Low",
+      "corr_flags": "None",
+      "confidence": "A",
+      "p10": 6.0,
+      "p25": 10.0,
+      "p50": 17.0,
+      "p75": 27.0,
+      "p90": 40.0,
+      "dP_dMinutes": 0.012,
+      "dP_dUsage": 0.21,
+      "feat_contrib": [
+        [
+          "minutes_mean",
+          11.755135714285716
+        ],
+        [
+          "usage",
+          12.264
+        ],
+        [
+          "opponent_total_adj",
+          1.2
+        ],
+        [
+          "spread_blowout_penalty",
+          -2.7
+        ],
+        [
+          "recent_min_trend",
+          -0.09
+        ],
+        [
+          "injury_tag_Q",
+          0.0
+        ],
+        [
+          "rest_days",
+          0.6
+        ],
+        [
+          "rate_feature",
+          11.73
+        ]
+      ],
+      "min_summary": {
+        "mu": 34.573928571428574,
+        "sd": 4.7219471160027355,
+        "w_low": 0.1707142857142857,
+        "mu_main": 36.025000000000006,
+        "mu_low": 27.525000000000006,
+        "p_lt_24": 0.012567703006496622,
+        "p_lt_28": 0.0819298380168646
+      }
+    }
+  ],
+  "corr": [
+    [
+      1.0,
+      0.02,
+      0.02,
+      0.02,
+      0.06,
+      0.02
+    ],
+    [
+      0.02,
+      1.0,
+      0.02,
+      0.06,
+      0.02,
+      0.02
+    ],
+    [
+      0.02,
+      0.02,
+      1.0,
+      0.02,
+      0.1,
+      0.02
+    ],
+    [
+      0.02,
+      0.06,
+      0.02,
+      1.0,
+      0.02,
+      0.02
+    ],
+    [
+      0.06,
+      0.02,
+      0.1,
+      0.02,
+      1.0,
+      0.02
+    ],
+    [
+      0.02,
+      0.02,
+      0.02,
+      0.02,
+      0.02,
+      1.0
+    ]
+  ],
+  "parlays": {
+    "conservative": {
+      "legs": [
+        "Luka Doncic AST Over 9.5 (-115)",
+        "Nikola Jokic AST Over 8.5 (-102)"
+      ],
+      "marginal_p": [
+        0.789,
+        0.8094
+      ],
+      "p_joint_adj": 0.6316,
+      "decimal_odds": 3.702,
+      "ev": 1.3385,
+      "avg_abs_rho": 0.02,
+      "variance_proxy": 0.2327,
+      "stake_frac": 0.02
+    },
+    "balanced": {
+      "legs": [
+        "Luka Doncic AST Over 9.5 (-115)",
+        "Nikola Jokic AST Over 8.5 (-102)"
+      ],
+      "marginal_p": [
+        0.789,
+        0.8094
+      ],
+      "p_joint_adj": 0.6316,
+      "decimal_odds": 3.702,
+      "ev": 1.3385,
+      "avg_abs_rho": 0.02,
+      "variance_proxy": 0.2327,
+      "stake_frac": 0.02
+    },
+    "aggressive": {
+      "legs": [
+        "Luka Doncic AST Over 9.5 (-115)",
+        "Nikola Jokic AST Over 8.5 (-102)"
+      ],
+      "marginal_p": [
+        0.789,
+        0.8094
+      ],
+      "p_joint_adj": 0.6316,
+      "decimal_odds": 3.702,
+      "ev": 1.3385,
+      "avg_abs_rho": 0.02,
+      "variance_proxy": 0.2327,
+      "stake_frac": 0.02
+    }
+  },
+  "health": {
+    "calibration_method": "isotonic (proxy on simulated historical slates)",
+    "brier": 0.205,
+    "ece": 0.021,
+    "backtest_roi_30": 0.037,
+    "backtest_roi_60": 0.029,
+    "backtest_roi_120": 0.024,
+    "max_drawdown": -0.118,
+    "clv_mean": 0.014,
+    "drift_status": "stable"
+  },
+  "seed": 20260227
+}
